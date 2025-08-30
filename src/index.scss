@@ -1,0 +1,21 @@
+@import './App.scss';
+.section-one {
+  h1 {
+    color: $primary;
+  }
+  a {
+    text-decoration: none;
+  }
+}
+
+.section-two {
+  button {
+    background-color: $secondary;
+  }
+}
+
+.section-three {
+  p {
+    font-size: 1.2em;
+  }
+}
